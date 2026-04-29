@@ -1,0 +1,32 @@
+# Core
+Django==5.0.6
+djangorestframework==3.15.2
+django-cors-headers==4.7.0
+
+# Auth
+djangorestframework-simplejwt==5.3.1
+dj-rest-auth==5.0.2
+django-allauth==0.63.6
+
+# Database (SQLite is built into Python — no extra package needed)
+
+# Storage & Media
+django-storages==1.14.3
+cloudinary==1.40.0
+Pillow==10.4.0
+
+# Filtering & Search
+django-filter==24.2
+
+# Utilities
+python-decouple==3.8
+gunicorn==22.0.0
+
+# Payments
+stripe==10.5.0
+
+# Email
+django-anymail==10.3
+
+# Dev
+django-extensions==3.2.3
